@@ -2,12 +2,12 @@
   "_comentario": "Catálogo público serverless de licencias firmadas con Ed25519 (solo hashes SHA-256, sin correos en claro).",
   "cefb4d2757ca3b72594bcd0733340b96c0769ec411458137e6b929a9d68225f8": {
     "correo_hash": "cefb4d2757ca3b72594bcd0733340b96c0769ec411458137e6b929a9d68225f8",
-    "vencimiento": "2026-12-22",
+    "vencimiento": "2027-01-11",
     "modulos": [
       "todos"
     ],
     "tipo": "mensual",
-    "activo": true,
-    "firma_digital": "pu/s3WGjHa6MlaF4LeLLsG2V7LRp+v1JB5QSo2NOR7vSh56ax07VCqmKkOCMFpGjjSRjc8xWBV+vcsQEZh07BQ=="
+    "activo": false,
+    "firma_digital": "4FC/pxsDFqvmJ8UeY76sqLgbwzsDHR2+qUXnpQszfc7qHHBtcmrxTbL3184mXk/GciHeKB/hYeAwu0s0gKpDCQ=="
   }
 }
